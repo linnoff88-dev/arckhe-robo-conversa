@@ -6,6 +6,7 @@
      hrefs do seletor ../ e ../es/ (ou ../en/), e imagens assets/ -> ../assets/. -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Robô conversa — a tabletop robot that talks to your Jarvis</title>
@@ -15,13 +16,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -52,7 +53,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0.1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -102,11 +103,11 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/guia/en/" rel="canonical"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/es/" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/" hreflang="x-default" rel="alternate"/>
+<link href="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/en/" rel="canonical"/><link href="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/es/" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/" hreflang="x-default" rel="alternate"/>
 
 
 
-<meta content="Robô conversa — a tabletop robot that talks to your Jarvis" property="og:title"/><meta content="Raspberry Pi 3 with a 7-inch display in a 3D-printed mount, with an animated face that listens to you and talks to your Jarvis server. Parts, STL files, software, and step-by-step instructions." property="og:description"/><meta content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-en.jpg" property="og:image"/>
+<meta content="Robô conversa — a tabletop robot that talks to your Jarvis" property="og:title"/><meta content="Raspberry Pi 3 with a 7-inch display in a 3D-printed mount, with an animated face that listens to you and talks to your Jarvis server. Parts, STL files, software, and step-by-step instructions." property="og:description"/><meta content="https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/assets/../capa/capa.png" property="og:image"/>
 <style>
   .techhead{background:var(--bg2);border-top:1px solid var(--amb);padding:42px 0}
   .techzone{background:var(--bg2)}
@@ -131,7 +132,7 @@
   .legenda{list-style:none;padding:0;margin:0;counter-reset:l}
   .legenda li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
   .legenda li:last-child{border:none}
-  .legenda li::before{counter-increment:l;content:counter(l);width:30px;height:30px;border-radius:8px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+  .legenda li::before{counter-increment:l;content:counter(l);width:30px;height:30px;border-radius:8px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
   .legenda b{display:block;font-family:Sora;font-size:.98rem}
   .legenda span{color:var(--mut);font-size:.9rem}
   .viewer{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 35%,#2a2418,#0b0b0e 70%);aspect-ratio:16/10}
@@ -159,13 +160,13 @@
   @media(max-width:680px){.dl{grid-template-columns:1fr}}
   .dl a.card{display:flex;gap:14px;align-items:center;color:var(--txt);transition:border-color .2s}
   .dl a.card:hover{border-color:var(--amb)}
-  .dl .ordem{flex:0 0 44px;height:44px;border-radius:12px;background:var(--amb);color:#1a1206;font:800 1.15rem Sora;display:flex;align-items:center;justify-content:center}
+  .dl .ordem{flex:0 0 44px;height:44px;border-radius:12px;background:var(--amb);color:#0a0a14;font:800 1.15rem Sora;display:flex;align-items:center;justify-content:center}
   .dl .ordem.cinza{background:var(--bg2);color:var(--mut);border:1px solid var(--line)}
   .dl small{display:block;color:var(--mut);font-size:.84rem}
   .monta{display:grid;grid-template-columns:repeat(2.1fr);gap:18px;counter-reset:m}
   @media(max-width:680px){.monta{grid-template-columns:1fr}}
   .monta figure{position:relative}
-  .monta figure::before{counter-increment:m;content:counter(m);position:absolute;top:12px;left:12px;width:36px;height:36px;border-radius:10px;background:var(--amb);color:#1a1206;font:800 1.05rem Sora;display:flex;align-items:center;justify-content:center;z-index:2}
+  .monta figure::before{counter-increment:m;content:counter(m);position:absolute;top:12px;left:12px;width:36px;height:36px;border-radius:10px;background:var(--amb);color:#0a0a14;font:800 1.05rem Sora;display:flex;align-items:center;justify-content:center;z-index:2}
   .monta figcaption b{display:block;color:var(--txt);font-family:Sora;font-size:.98rem;margin-bottom:.2em}
   .aviso{display:flex;gap:14px;padding:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:12px;margin-top:22px}
   .aviso svg{flex:0 0 24px;width:24px;height:24px;color:var(--amb)}
@@ -181,8 +182,8 @@
   details[open] summary::after{content:"–"}
   details p{color:var(--mut);margin:.7em 0 0}
   .step img{border-radius:12px;border:1px solid var(--line);display:block;width:100%;max-width:640px;height:auto;margin:.4em 0 .8em}
-  body.light .btn,body.light .step .b,body.light .legenda li::before,body.light .dl .ordem:not(.cinza),body.light .monta figure::before{background:#FACC15;color:#1a1206}
-  body.light .numeros b,body.light .checks .card b.v{color:#854d0e}
+  body.light .btn,body.light .step .b,body.light .legenda li::before,body.light .dl .ordem:not(.cinza),body.light .monta figure::before{background:#6C67BD;color:#0a0a14}
+  body.light .numeros b,body.light .checks .card b.v{color:#6C67BD}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js" type="module"></script>  <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -199,8 +200,8 @@
 <symbol fill="none" id="i-chave" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 6.3-6.3"></path><path d="M3 21l6-6"></path></symbol>
 <symbol fill="none" id="i-baixar" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"></path><path d="M4 21h16"></path></symbol>
 </svg>
-<nav><div class="wrap"><a class="brand" href="#top">🤖 Conversational Robot</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a></span><div class="links"><a class="sec" href="#como">How it talks</a><a class="sec" href="#modelo3d">3D model</a><a class="sec" href="#medidas">Measurements</a><a class="sec" href="#tecnico">Kit (technical)</a><span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span><button aria-label="Toggle theme" class="tgl" id="themeToggle">☀️</button><a href="https://github.com/linnoff88-dev/robo-conversa">GitHub</a></div></div></nav>
-<header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Open project · 3D printing · Raspberry Pi 3</span><h1>A robot on your desk that <span class="amb">listens and responds.</span></h1><p class="lead">Talk to your Jarvis without opening your phone or computer: imagine touching the screen, asking anything out loud, and watching the robot’s face think, speak, and smile with a response from your own Jarvis. That’s what this project puts together: a Raspberry Pi 3 behind a 7-inch screen, in a nice 3D-printed stand that attaches to your desk. The stand works with the Pi in a case or without one. The parts and software are here; the assembly has been checked on a computer and has not yet been printed or assembled.</p><div class="cta"><a class="btn" href="#como">See how it talks</a><a class="btn ghost" href="#downloads">Download the parts</a></div></div><figure><img alt="Robô conversa banner: the tabletop robot with a 7-inch screen showing two yellow eyes, beside the title A robot that talks on your desk" src="../assets/banner-en.jpg"/><figcaption style="padding:8px 12px;font-size:.8rem;color:var(--mut);background:var(--card)">Image generated from the actual 3D model (Blender). The robot has not been printed yet.</figcaption></figure></div></header>
+<nav><div class="wrap"><a class="brand" href="#top">🤖 Conversational Robot</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a></span><div class="links"><a class="sec" href="#como">How it talks</a><a class="sec" href="#modelo3d">3D model</a><a class="sec" href="#medidas">Measurements</a><a class="sec" href="#tecnico">Kit (technical)</a><span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span><button aria-label="Toggle theme" class="tgl" id="themeToggle">☀️</button><a href="https://github.com/linnoff88-dev/arckhe-robo-conversa">GitHub</a></div></div></nav>
+<header class="hero" id="top"><div class="glow"></div><div class="wrap"><div><span class="chip">Open project · 3D printing · Raspberry Pi 3</span><h1>A robot on your desk that <span class="amb">listens and responds.</span></h1><p class="lead">Talk to your Jarvis without opening your phone or computer: imagine touching the screen, asking anything out loud, and watching the robot’s face think, speak, and smile with a response from your own Jarvis. That’s what this project puts together: a Raspberry Pi 3 behind a 7-inch screen, in a nice 3D-printed stand that attaches to your desk. The stand works with the Pi in a case or without one. The parts and software are here; the assembly has been checked on a computer and has not yet been printed or assembled.</p><div class="cta"><a class="btn" href="#como">See how it talks</a><a class="btn ghost" href="#downloads">Download the parts</a></div></div><figure><img alt="Robô conversa banner: the tabletop robot with a 7-inch screen showing two yellow eyes, beside the title A robot that talks on your desk" src="../assets/../capa/capa.png"/><figcaption style="padding:8px 12px;font-size:.8rem;color:var(--mut);background:var(--card)">Image generated from the actual 3D model (Blender). The robot has not been printed yet.</figcaption></figure></div></header>
 <div aria-label="The project in numbers" class="numeros">
 <div><b>5–6</b><span>printed parts (6 if your Pi doesn’t have a case)</span></div>
 <div><b>7"</b><span>touchscreen, 800 × 480</span></div>
@@ -209,7 +210,7 @@
 <div><b>211</b><span>mm in total height</span></div>
 <div><b>0</b><span>motors and solder joints</span></div>
 </div>
-<section class="resumo" id="resumo"><div class="wrap"><h2>In short</h2><p>Robô conversa is a 3D-printed desktop stand for the Raspberry Pi 3 with the official 7-inch screen. An animated face (eyes and mouth in ARCKHÉ yellow) runs on the stand. You touch the screen and speak, and the Pi sends your voice to your Jarvis server, which responds; the robot plays the response and moves its mouth in sync. You need a desktop 3D printer large enough (the 256 mm Bambu Lab A1 works), a Raspberry Pi 3, the screen, a USB microphone, and a small speaker. The design and software were checked on a computer, with automated tests and a mock Jarvis server; nothing has been printed or connected to a real screen yet. Jarvis needs a route <code>/conversa</code> (the contract is further down).</p><figure class="foto fotobig"><img alt="Grid banner: the tabletop robot shown at an angle, with eyes on the screen" loading="lazy" src="../assets/banner-grade-en.jpg"/></figure></div></section>
+<section class="resumo" id="resumo"><div class="wrap"><h2>In short</h2><p>Robô conversa is a 3D-printed desktop stand for the Raspberry Pi 3 with the official 7-inch screen. An animated face (eyes and mouth in ARCKHÉ yellow) runs on the stand. You touch the screen and speak, and the Pi sends your voice to your Jarvis server, which responds; the robot plays the response and moves its mouth in sync. You need a desktop 3D printer large enough (the 256 mm Bambu Lab A1 works), a Raspberry Pi 3, the screen, a USB microphone, and a small speaker. The design and software were checked on a computer, with automated tests and a mock Jarvis server; nothing has been printed or connected to a real screen yet. Jarvis needs a route <code>/conversa</code> (the contract is further down).</p><figure class="foto fotobig"><img alt="Grid banner: the tabletop robot shown at an angle, with eyes on the screen" loading="lazy" src="../assets/../capa/capa.png"/></figure></div></section>
 <!-- VIDEO: projeto PT -->
 <section id="como"><div class="wrap"><span class="chip">How it talks</span><h2>Tap, speak, listen</h2><p class="sub">The Pi is lightweight: it only records, sends the audio, and plays the response. Your Jarvis server understands the speech and thinks. The face changes state at each step.</p>
 <div class="grid g4">
@@ -355,6 +356,6 @@ python3 ponte/robo.py</pre></div></div>
 <details><summary>Can I use it without a touch screen?</summary><p>Yes: the Space key does the same thing as a tap. On a USB keyboard, or use <code>curl -X POST http://127.0.0.1:8765/ouvir</code> e <code>/parar</code>.</p></details>
 </div></section>
 </div>
-<footer><div class="wrap"><p><span class="pill">Blender</span><span class="pill">manifold3d</span><span class="pill">trimesh</span><span class="pill">Python</span><span class="pill">Bambu Studio</span></p><p>Robô conversa · open research and education project</p><p><a href="https://github.com/linnoff88-dev/robo-conversa">Code and files</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="https://ARCKHÉ.pro">PRO</a></p></div></footer>
+<footer><div class="wrap"><p><span class="pill">Blender</span><span class="pill">manifold3d</span><span class="pill">trimesh</span><span class="pill">Python</span><span class="pill">Bambu Studio</span></p><p>Robô conversa · open research and education project</p><p><a href="https://github.com/linnoff88-dev/arckhe-robo-conversa">Code and files</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="https://ARCKHÉ.pro">PRO</a></p></div></footer>
 <script>(function(){const b=document.body,t=document.getElementById('themeToggle'),k='robo-conversa-theme';try{if(localStorage.getItem(k)==='light'){b.classList.add('light');t.textContent='🌙'}}catch(e){}t.addEventListener('click',function(){const light=b.classList.toggle('light');t.textContent=light?'🌙':'☀️';try{localStorage.setItem(k,light?'light':'dark')}catch(e){}})})();</script>
 </body></html>

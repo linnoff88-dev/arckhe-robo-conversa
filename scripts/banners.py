@@ -4,7 +4,7 @@ B = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'; R = '/usr/share/font
 def banner(t1, t2, out, grade):
     W, H = 1600, 900
     r = Image.open('estudo/renders/conjunto.png').convert('RGB'); r = r.resize((int(r.width * .9), int(r.height * .9)))
-    im = Image.new('RGB', (W, H), '#0c0c10')
+    im = Image.new('RGB', (W, H), '#0a0a14')
     m = Image.new('L', r.size, 255)
     for x in range(330): m.paste(int(255 * x / 330), (x, 0, x + 1, r.height))   # esmaece a borda esquerda
     im.paste(r, (330, -45), m)

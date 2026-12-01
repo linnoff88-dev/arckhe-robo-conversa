@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rosto do robô</title>
 <style>
-  html,body{margin:0;height:100%;background:#0c0c10;overflow:hidden;cursor:none;user-select:none}
+  html,body{margin:0;height:100%;background:#0a0a14;overflow:hidden;cursor:none;user-select:none}
   canvas{display:block;width:100vw;height:100vh}
 
 /* === ARCKHÉ Responsive === */
@@ -38,7 +39,7 @@
 <script>
 // Rosto do robô (800x480). Estados vêm da ponte por SSE: dormindo, ouvindo, pensando, falando, feliz.
 const C = document.getElementById('c'), g = C.getContext('2d');
-const AMARELO = '#FACC15', FUNDO = '#0c0c10', AZUL = '#38bdf8';
+const AMARELO = '#6C67BD', FUNDO = '#0a0a14', AZUL = '#697B93';
 let estado = 'ocioso', nivel = 0, nivelAlvo = 0, piscar = 0, proxPiscar = 2, olhaX = 0, olhaY = 0, alvoX = 0, alvoY = 0, t0 = performance.now();
 
 function rr(x, y, w, h, r) { g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, r); g.fill(); }
