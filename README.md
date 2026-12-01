@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Robô conversa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/)
+[![Robô conversa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/index.html)
 
 ## O que é
 
