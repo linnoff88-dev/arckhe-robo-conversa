@@ -30,7 +30,7 @@ Who does what: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p`.
 6. ⚙️ Banners from the actual render: `python3 scripts/banners.py` (no AI artwork: the robot has not been printed yet).
 7. 🧠 Software: `python3 software/testes/test_ponte.py` (4 tests; starts a fake Jarvis, checks states, token, mouth, and server failure).
 8. 🧠 Copy STL, GLB, and `verificacao.json` to `guia/downloads/` and rebuild both ZIPs (parts and software).
-9. 🧠 Write the PT guide (`python3 scripts/monta_guia.py` → `guia/index.html`); ⚙️ translate to EN/ES: `python3 ~/projetos/wifi/scripts/traduz-pagina-codex.py html --base guia --pages index.html --langs en es --site-url https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/en/` and then `python3 scripts/pos_guia.py`.
+9. 🧠 Write the PT guide (`python3 scripts/monta_guia.py` → `guia/index.html`); ⚙️ translate to EN/ES: `python3 ~/projetos/wifi/scripts/traduz-pagina-codex.py html --base guia --pages index.html --langs en es --site-url https://linnoff88-dev.github.io/arckhe-robo-conversa/guia/en/ and then `python3 scripts/pos_guia.py`.
 10. 🤖 Independent guide reviewer; check at 360 px and 1280 px over local HTTP.
 11. 🧠 Commit and push (author linnoff88-dev); GitHub Pages publishes automatically. Push over SSH (the HTTPS token does not have the `workflow` scope).
 12. 🧠 Portal (ARCKHÉ AI) and ARCKHÉ.ROBOT topic; the guide video will be added later at the `<!-- VIDEO -->` marker.
